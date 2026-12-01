@@ -2,9 +2,6 @@
 
 > A precision-first, fully client-side tool for estimating GPU memory, throughput, latency, and cloud costs for any LLM workload.
 
-Built for ML engineers, infrastructure architects, and developers who need accurate hardware estimates — not ballpark guesses.
-
----
 
 ## What it does
 
